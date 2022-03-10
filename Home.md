@@ -38,6 +38,7 @@
 
 
 ## UI 설계
+https://www.miricanvas.com/workspace/design
 메인 화면 <br/>
 <img src="https://user-images.githubusercontent.com/47975991/157648600-be074d7a-52c7-44f4-b296-e62ac94dd1c6.png" width="40%" height="40%">
 
