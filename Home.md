@@ -38,9 +38,8 @@
 
 
 ## UI 설계
-https://www.miricanvas.com/v/1xo344 <br/>
 메인 화면 <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157648600-be074d7a-52c7-44f4-b296-e62ac94dd1c6.png" width="40%" height="40%">
+<img src="https://user-images.githubusercontent.com/63227474/157653547-3b5da0ef-7594-4835-92b4-8fcf6162b846.png" width="40%" height="40%">
 
 검색 화면 <br/>
 <img src="https://user-images.githubusercontent.com/47975991/157648940-d39c9239-01a7-4aef-a015-f4f4fef527fe.png" width="40%" height="40%">
@@ -49,7 +48,7 @@ https://www.miricanvas.com/v/1xo344 <br/>
 <img src="https://user-images.githubusercontent.com/47975991/157649025-5269fdb1-0307-4a0b-b25d-cfdcf25d2393.png" width="40%" height="40%">
 
 상세 페이지 (편의시설) <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649139-ad6a9129-dddb-44ed-83d8-6e91f96acb03.png" width="40%" height="40%">
+<img src="https://user-images.githubusercontent.com/63227474/157654595-d56e10ef-2efa-4489-a37f-fe7a3f7b87dc.png" width="40%" height="40%">
 
 상세 페이지 (후기) <br/>
 <img src="https://user-images.githubusercontent.com/47975991/157649172-99bfeeeb-8bf3-4f49-9b57-18ff67926ef8.png" width="40%" height="40%">
