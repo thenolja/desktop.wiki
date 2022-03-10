@@ -2,15 +2,49 @@
 
 ![unknown](https://user-images.githubusercontent.com/47975991/157647014-db71a751-418f-4c32-bfa2-d9a3943db45d.png)
 
-기존에 모바일 화면만 제공하는 야놀자 서비스를 데스크탑 화면으로 재구성한 서비스
+대표적인 국내 숙소 예약 서비스인 **야놀자**를 데스크탑 화면으로 재구성한 서비스
+<br/>
+Hotes API를 이용하여 다음 기능을 제공한다. 
 
-## 시작하게 된 계기
-- 기존에 모바일 환경만 제공하여 데스크탑 사용자로서 불편함을 느낌
-- lighthouse 검사 결과 성능, 접근성 부분에서 낮은 수치로 검사돼 이것을 개선
+* 원하는 키워드로 숙소 검색 
+* 최근  숙소를 바탕으로 한 숙소 추천
+* 지역별 숙소 추천
+* 상세 정보 및 리뷰 조회/등록 
+* 숙소 예약
+
+<br/>
+<br/>
+
+## 시작하게 된 계기   
+
+
+### 야놀자를 데스크탑 환경에서 이용할 수 없을까? 🤔
+
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/48747805/157668111-58ae1795-2bb5-46b9-94f1-71699dc456ec.png" width="80%" height="80%">
+
+> 모바일 화면만을 제공하고 있는 야놀자 
+
+
+<br/>
+
+
+
+### 야놀자의 Lighthouse 결과는? 🙄
+
+![20220310_190638](https://user-images.githubusercontent.com/47975991/157641514-edb01567-8703-4e37-8330-5144e4851043.png)
+  
+
+### 문제는, ###
   - 성능 : 사용되지 않는 js 코드 로드 
   - 접근성 : 이미지 alt 어트리뷰트 부재, 포커스된 요소 시각적 확인 불가, 버튼에 식별 가능한 이름 부재
    
-![20220310_190638](https://user-images.githubusercontent.com/47975991/157641514-edb01567-8703-4e37-8330-5144e4851043.png)
+
+
+<br/>
+<br/>
 
 
 ## 사용 기술
@@ -25,6 +59,7 @@
    ![20220310_190638](https://img.shields.io/badge/node.js-green?style=for-the-badge&logo=node.js&logoColor=black)
    ![20220310_190638](https://img.shields.io/badge/netlify-7fffd4?style=for-the-badge&logo=netlify&logoColor=black)
 
+<br/>
 
 ## 프로젝트 목표
 
@@ -33,34 +68,65 @@
 - 스프린트 단위의 목표 수립 및 프로젝트 진행
 - React를 통한 CDD 방식의 개발론 적용 
 
+<br/>
+
+
 ## Usecase 
 ![Untitled_Diagram drawio](https://user-images.githubusercontent.com/47975991/157647713-bb9d6f98-d62c-482c-8fdf-37efa8c68335.png)
 
+<br/>
+
 
 ## UI 설계
-메인 화면 <br/>
-<img src="https://user-images.githubusercontent.com/63227474/157653547-3b5da0ef-7594-4835-92b4-8fcf6162b846.png" width="40%" height="40%">
 
-검색 화면 <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157648940-d39c9239-01a7-4aef-a015-f4f4fef527fe.png" width="40%" height="40%">
+<br/>
 
-상세 페이지 (객실) <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649025-5269fdb1-0307-4a0b-b25d-cfdcf25d2393.png" width="40%" height="40%">
+### 메인 페이지 
 
-상세 페이지 (편의시설) <br/>
-<img src="https://user-images.githubusercontent.com/63227474/157654595-d56e10ef-2efa-4489-a37f-fe7a3f7b87dc.png" width="40%" height="40%">
+<br/> 
+<br/>
 
-상세 페이지 (후기) <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649172-99bfeeeb-8bf3-4f49-9b57-18ff67926ef8.png" width="40%" height="40%">
 
-예약 페이지 <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649288-6e23e2d8-1543-4aa0-9dde-3404fdc49c5a.png" width="40%" height="40%">
+![main](https://user-images.githubusercontent.com/48747805/157671767-d8e1fc34-86c1-42ab-b6e6-1dd928ba7b66.png)
 
-마이 페이지 <br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649733-2fd129c6-28c3-40ff-a61d-559fe14c2d84.png" width="40%" height="40%">
 
-후기 남기기<br/>
-<img src="https://user-images.githubusercontent.com/47975991/157649287-cdd1f679-50bc-4fff-b9db-644d1dca3681.png" width="40%" height="40%">
 
-## API
+ <br/>  
+
+### 상세 페이지 
+
+<br/> <br/>
+
+
+![detail](https://user-images.githubusercontent.com/48747805/157672612-372016da-2998-42f7-8229-ca437f46d1b9.png)
+
+
+<br/> 
+
+### 예약 페이지 
+
+<br/> 
+<br/> 
+
+
+<img src="https://user-images.githubusercontent.com/48747805/157673391-f4495ba7-1f80-4c1d-b983-8902e5ec84f5.png" width="50%" height="50%">
+
+
+<br/> 
+
+### 마이 페이지 
+
+<br/> 
+<br/>
+
+![mypage](https://user-images.githubusercontent.com/48747805/157673655-b92be386-9140-4412-9a92-eebd96dccef8.png)
+
+<br/>
+
+## API 및 모델 설계 
 https://www.miricanvas.com/v/1xjyyg
+
+
+<br/>
+
+<br/>
