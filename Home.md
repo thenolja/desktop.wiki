@@ -18,15 +18,14 @@ Hotels API를 이용하여 다음 기능을 제공한다.
 ## 시작하게 된 계기   
 
 
-### 야놀자를 데스크탑 환경에서 이용할 수 없을까? 🤔
+### 야놀자의 데스크탑 화면은 어떻게 구성되어 있을까? 🤔
 
 
 <br/>
 
 <img src="https://user-images.githubusercontent.com/48747805/157668111-58ae1795-2bb5-46b9-94f1-71699dc456ec.png" width="80%" height="80%">
 
-> 모바일 화면만을 제공하고 있는 야놀자 
-
+> 모바일 화면만을 제공하고 있는 야놀자. 데스크탑 화면에 최적화되어 있지 않아 데스크탑 이용자에게 불편함을 야기한다. 
 
 <br/>
 
@@ -48,14 +47,12 @@ Hotels API를 이용하여 다음 기능을 제공한다.
 
 
 ## 사용 기술
-   ![20220310_190638](https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-   ![20220310_190638](https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-   ![20220310_190638](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-   ![20220310_190638](https://img.shields.io/badge/webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-   ![20220310_190638](https://img.shields.io/badge/babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black)
-   ![20220310_190638](https://img.shields.io/badge/typescript-informational?style=for-the-badge&logo=typescript&logoColor=black)
+
++ Vite, ESBuild, Styled Component, SWR 기술뱃지 추가
+
    ![20220310_190638](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react&logoColor=9cg)
    ![20220310_190638](https://img.shields.io/badge/redux-white?style=for-the-badge&logo=redux&logoColor=blueviolet)
+   ![20220310_190638](https://img.shields.io/badge/typescript-informational?style=for-the-badge&logo=typescript&logoColor=black)
    ![20220310_190638](https://img.shields.io/badge/node.js-green?style=for-the-badge&logo=node.js&logoColor=black)
    ![20220310_190638](https://img.shields.io/badge/netlify-7fffd4?style=for-the-badge&logo=netlify&logoColor=black)
 
@@ -66,7 +63,6 @@ Hotels API를 이용하여 다음 기능을 제공한다.
 - 타입스크립트를 통한 선언된 타입 환경에서의 안정적인 개발
 - 기존 서비스에서 아쉬운 사항을 개선하며 사용성 향상
 - 스프린트 단위의 목표 수립 및 프로젝트 진행
-- React를 통한 CDD 방식의 개발론 적용 
 
 <br/>
 
