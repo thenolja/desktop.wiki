@@ -48,14 +48,19 @@ Hotels API를 이용하여 다음 기능을 제공한다.
 
 ## 사용 기술
 
-+ Vite, ESBuild, Styled Component, SWR, Firebase 기술뱃지 추가
-
    ![20220310_190638](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react&logoColor=9cg)
    ![20220310_190638](https://img.shields.io/badge/redux-white?style=for-the-badge&logo=redux&logoColor=blueviolet)
    ![20220310_190638](https://img.shields.io/badge/typescript-informational?style=for-the-badge&logo=typescript&logoColor=black)
+   ![20220310_190638](https://img.shields.io/badge/StyledComponents-ff69b4?style=for-the-badge&logo=StyledComponents&logoColor=black)
+   ![20220310_190638](https://img.shields.io/badge/vite-9944ff?style=for-the-badge&logo=vite&logoColor=ffbb00)
+   ![20220310_190638](https://img.shields.io/badge/ESBuild-ffcc00?style=for-the-badge&logo=ESBuild&logoColor=black)
+   <br />
+
    ![20220310_190638](https://img.shields.io/badge/node.js-green?style=for-the-badge&logo=node.js&logoColor=black)
    ![20220310_190638](https://img.shields.io/badge/netlify-7fffd4?style=for-the-badge&logo=netlify&logoColor=black)
-
+   ![20220310_190638](https://img.shields.io/badge/swr-white?style=for-the-badge&logo=swr&logoColor=9cg)
+   ![20220310_190638](https://img.shields.io/badge/Firebase-black?style=for-the-badge&logo=Firebase&logoColor=9cg)
+   
 <br/>
 
 ## 프로젝트 목표
